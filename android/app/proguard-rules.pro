@@ -19,3 +19,14 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+# Keep application class
+#-keep class ** extends android.app.Application
+
+# Keep Activities
+#-keep class ** extends android.app.Activity
+
+# Keep Fragments
+#-keep class ** extends androidx.fragment.app.Fragment
+
+# Keep Views
+#-keep class ** extends android.view.View
